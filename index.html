@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>슬라이드만들어보기</title>
+
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/style.css">
+
+    <script src="./js/jquery-1.12.4.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="./js/custom.js"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="hd_wrap">
+            <h1>
+                <a href="/">
+                    <img src="./images/logo_w.svg" alt="슬라이드만들어보기">
+                </a>
+            </h1>
+            <nav class="gnb">
+                <ul>
+                    <li>
+                        <a href="#">커피</a>
+                        <ul>
+                            <li><a href="#">아메리카노</a></li>
+                            <li><a href="#">카페라떼</a></li>
+                            <li><a href="#">카푸치노</a></li>
+                            <li><a href="#">에스프레소</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#">음료</a>
+                        <ul>
+                            <li><a href="#">에이드</a></li>
+                            <li><a href="#">스무디</a></li>
+                            <li><a href="#">티(Tea)</a></li>
+                            <li><a href="#">주스</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#">디저트</a>
+                        <ul>
+                            <li><a href="#">케이크</a></li>
+                            <li><a href="#">마카롱</a></li>
+                            <li><a href="#">쿠키</a></li>
+                            <li><a href="#">스콘</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#">MD상품</a>
+                        <ul>
+                            <li><a href="#">원두</a></li>
+                            <li><a href="#">머그컵</a></li>
+                            <li><a href="#">텀블러</a></li>
+                            <li><a href="#">드립세트</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#">매장안내</a>
+                        <ul>
+                            <li><a href="#">매장찾기</a></li>
+                            <li><a href="#">오픈예정</a></li>
+                            <li><a href="#">가맹문의</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </nav>
+        </div>
+
+
+
+    </header>
+
+    <section class="main_visual">
+        <h2 class="blind">메인비주얼</h2>
+        <div class="swiper main_visual_slide">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide itm itm01">
+                    <div class="slg">
+                        <strong>하루의 모든 순간을 더 특별하게 만드는 커피</strong>
+                        <p>일상에 자연스럽게 스며드는 깊은 향과 편안함을 전합니다.</p>
+                    </div>
+                </div>
+                <div class="swiper-slide itm itm02">
+                    <div class="slg">
+                        <strong>한 잔의 커피에 담은 우리의 철학과 기준</strong>
+                        <p>엄선된 원두와 정교한 로스팅으로 완성한 진짜 커피를 경험하세요.</p>
+                    </div>
+                </div>
+                <div class="swiper-slide itm itm03">
+                    <div class="slg">
+                        <strong>지금, 가장 감각적인 커피를 만나는 순간</strong>
+                        <p>스타일과 맛을 모두 담은 새로운 커피 경험을 만나보세요.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="arrows">
+                <button class="prev">
+                    <i data-lucide="arrow-big-left-dash" class="icon"></i>
+                </button>
+                <button class="next">
+                    <i data-lucide="arrow-big-right-dash" class="icon"></i>
+                </button>
+            </div>
+
+            <div class="page"></div>
+        </div>
+    </section>
+
+
+    <section class="main_product">
+
+        <div class="title">
+            <h2>Today's Special</h2>
+            <p>오늘 더욱 특별하게 즐기는 추천 메뉴</p>
+        </div>
+
+
+        <div class="inner">
+            <div class="itm">
+                <div class="img_box">
+                    <img src="./images/img_box_img01.jpg" alt="슬라이드만들어보기">
+                </div>
+                <div class="txt_box">
+                    <strong>카페라떼</strong>
+                    <p>에스프레소에 부드러운 우유를 더해 깊고 고소한 풍미를 느낄 수 있는 부드러운 커피</p>
+                </div>
+            </div>
+            <div class="itm">
+                <div class="img_box">
+                    <img src="./images/img_box_img02.jpg" alt="슬라이드만들어보기">
+                </div>
+                <div class="txt_box">
+                    <strong>카페모카</strong>
+                    <p>진한 에스프레소와 달콤한 초콜릿, 부드러운 우유가 어우러진 달콤하고 풍부한 커피</p>
+                </div>
+            </div>
+            <div class="itm">
+                <div class="img_box">
+                    <img src="./images/img_box_img03.jpg" alt="슬라이드만들어보기">
+                </div>
+                <div class="txt_box">
+                    <strong>카푸치노</strong>
+                    <p>에스프레소와 따뜻한 우유, 풍성한 우유 거품이 조화를 이루는 부드럽고 깊은 맛의 커피</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <footer class="footer">
+        <div class="inner">
+
+            <ul class="footer_menu">
+                <li><a href="#">개인정보처리방침</a></li>
+                <li><a href="#">이용약관</a></li>
+                <li><a href="#">가맹문의</a></li>
+                <li><a href="#">매장찾기</a></li>
+            </ul>
+
+            <div class="footer_info">
+                <p>부산광역시 ㅇㅇ구 ㅇㅇㅇ로 123, 커피빌딩 5층</p>
+                <p>대표 : ㅇㅇㅇ | 사업자등록번호 : 123-4-56789</p>
+                <p>TEL : 01-234-5678 | FAX : 01-234-5678</p>
+                <p>E-mail : abcde@dailycoffee.co.kr</p>
+            </div>
+
+            <div class="copyright">
+                <p>COPYRIGHT © DAILY COFFEE CO., LTD. ALL RIGHTS RESERVED.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
